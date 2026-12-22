@@ -90,9 +90,9 @@ def main():
 
     today = datetime.now().strftime('%d %b %Y')
 
-    print("\n--- Sending 2 emails ---")
-    send_email(f"Special Situations — {today}", msg1)
-    send_email(f"Fallen IPOs — {today}", msg2)
+    print("\n--- Emails disabled; skipping send ---")
+    # send_email(f"Special Situations — {today}", msg1)
+    # send_email(f"Fallen IPOs — {today}", msg2)
     print("Done.")
 
 
